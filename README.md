@@ -11,7 +11,7 @@ Abra `index.html` no navegador para visualizar. A publicação é feita automati
 Todo o conteúdo abaixo é **ilustrativo** e precisa ser substituído por informações reais:
 
 - **Textos e preços:** a seção de serviços exibe valores de exemplo; confirme serviços e tabela de preços.
-- **Contato:** endereço, WhatsApp e horário são exemplos. Edite os textos em `#contato`, o bloco JSON-LD no `<head>` e o link do Google Maps.
+- **Contato:** a cidade é Unaí-MG; endereço completo, WhatsApp e horário (no JSON-LD) ainda são exemplos. Edite o cartão em `#contato`, o bloco JSON-LD no `<head>` e o link do Google Maps.
 - **WhatsApp:** altere `const whatsappNumber = "5511999999999";` no script no fim de `index.html` para o número real com DDI e DDD, somente dígitos.
 - **Depoimentos:** os três depoimentos são fictícios e estão identificados como exemplo. Substitua por avaliações reais autorizadas ou remova a seção `#depoimentos`.
 - **Fotos:** as imagens vêm do Pexels, com créditos linkados na página. Troque por fotos reais e autorizadas da barbearia quando possível.
