@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nakshimov.github.io/barbeariadosheik/sitemap.xml
