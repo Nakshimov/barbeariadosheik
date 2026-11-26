@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#1e1a14">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="canonical" href="https://nakshimov.github.io/barbeariadosheik/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
@@ -191,11 +192,11 @@ h2{font-size:clamp(2.2rem,4.6vw,3.9rem);margin-bottom:18px}
 /* Testimonials */
 .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .quote{min-height:230px;padding:24px;border:1px solid var(--line);background:linear-gradient(160deg,var(--panel-2),#2a241b)}
-.tag{display:inline-block;padding:5px 9px;border:1px solid var(--gold-dim);color:var(--gold-2);font-size:.6rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
-.stars{margin-top:16px;color:var(--gold);font-size:.75rem;letter-spacing:.18em}
-.quote blockquote{margin:12px 0 24px;font:italic 1.15rem/1.5 Georgia,serif;color:#eee3cb}
-.quote footer{color:var(--gold-2);font-size:.8rem;font-weight:800}
-.quote footer span{display:block;margin-top:3px;color:var(--muted);font-size:.74rem;font-weight:400}
+.feature-num{color:var(--gold);font-size:.68rem;font-weight:800;letter-spacing:.2em}
+.feature-icon{width:46px;height:46px;margin:22px 0 18px;display:grid;place-items:center;border:1px solid var(--gold-dim);color:var(--gold)}
+.feature-icon svg{width:23px}
+.feature h3{margin-bottom:10px;font-size:1.35rem}
+.feature p{margin:0;color:var(--muted);font-size:.85rem}
 
 /* Contact */
 .contact{position:relative;overflow:hidden}
@@ -286,7 +287,7 @@ h2{font-size:clamp(2.2rem,4.6vw,3.9rem);margin-bottom:18px}
     <div class="container hero-grid">
       <div class="hero-copy">
         <p class="eyebrow">Unaí · MG — Atendimento exclusivo</p>
-        <h1>Barbearia<span>do Sheik.</span></h1>
+        <h1>Barbearia <span>do Sheik.</span></h1>
         <p>Cortes precisos, barba esculpida e um acabamento que mistura a tradição da barbearia clássica ao requinte de um ritual de luxo.</p>
         <div class="buttons">
           <a class="button primary" href="#servicos">Explorar serviços ↓</a>
@@ -374,16 +375,31 @@ h2{font-size:clamp(2.2rem,4.6vw,3.9rem);margin-bottom:18px}
     <p class="note">Fotos de banco usadas apenas como referência visual; não representam a Barbearia do Sheik.</p>
   </div></section>
 
-  <section class="section" id="depoimentos"><div class="container">
+  <section class="section" id="diferenciais"><div class="container">
     <div class="head">
-      <p class="eyebrow">Palavra dos clientes</p>
-      <h2>Experiências de elite</h2>
-      <p class="lede">Depoimentos fictícios, usados apenas como exemplo de conteúdo.</p>
+      <p class="eyebrow">O que nos define</p>
+      <h2>Por que escolher a Sheik</h2>
+      <p class="lede">Três compromissos que transformam um simples corte em uma experiência de luxo.</p>
     </div>
     <div class="quotes">
-      <article class="quote"><span class="tag">Exemplo</span><div class="stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 de 5 estrelas</span></div><blockquote>“O acabamento é impecável. Saí de lá com a sensação de que o dia virou outro.”</blockquote><footer>Rafael M.<span>Cliente ilustrativo</span></footer></article>
-      <article class="quote"><span class="tag">Exemplo</span><div class="stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 de 5 estrelas</span></div><blockquote>“Ambiente lindo, atendimento caprichado e barba perfeita. Virei cliente fixo.”</blockquote><footer>Carlos A.<span>Cliente ilustrativo</span></footer></article>
-      <article class="quote"><span class="tag">Exemplo</span><div class="stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 de 5 estrelas</span></div><blockquote>“O ritual da toalha quente virou o melhor momento da minha semana. Recomendo.”</blockquote><footer>Diego S.<span>Cliente ilustrativo</span></footer></article>
+      <article class="quote feature">
+        <span class="feature-num">01 / PRECISÃO</span>
+        <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><path d="M8.2 7.7 20 18M8.2 16.3 20 6"/></svg></span>
+        <h3>Precisão no corte</h3>
+        <p>Linhas, transições e acabamento conferidos em cada detalhe — do degradê ao último ajuste.</p>
+      </article>
+      <article class="quote feature">
+        <span class="feature-num">02 / PRODUTOS</span>
+        <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2.5 14 9l6.5 2-6.5 2-2 6.5-2-6.5L3.5 11 10 9Z"/><path d="M19 3v4m-2-2h4"/></svg></span>
+        <h3>Produtos premium</h3>
+        <p>Óleos, pomadas e toalha quente selecionados para cuidar do cabelo e da barba.</p>
+      </article>
+      <article class="quote feature">
+        <span class="feature-num">03 / EXPERIÊNCIA</span>
+        <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m3 7 4 4 5-7 5 7 4-4-2 11H5Z"/><path d="M5 20h14"/></svg></span>
+        <h3>Atendimento reservado</h3>
+        <p>Tempo, atenção e um ambiente pensado para você sair com o visual que deseja.</p>
+      </article>
     </div>
   </div></section>
 
@@ -402,10 +418,10 @@ h2{font-size:clamp(2.2rem,4.6vw,3.9rem);margin-bottom:18px}
 <footer class="site-footer"><div class="container foot-top">
   <span class="foot-brand">Barbearia do Sheik</span>
   <nav class="foot-links" aria-label="Navegação do rodapé">
-    <a href="#servicos">Serviços</a><a href="#sobre">Sobre</a><a href="#galeria">Galeria</a><a href="#depoimentos">Depoimentos</a><a href="#contato">Contato</a><a href="#inicio">Voltar ao topo ↑</a>
+    <a href="#servicos">Serviços</a><a href="#sobre">Sobre</a><a href="#galeria">Galeria</a><a href="#diferenciais">Diferenciais</a><a href="#contato">Contato</a><a href="#inicio">Voltar ao topo ↑</a>
   </nav>
 </div><div class="container foot-bottom">
-  <p>Fotos, depoimentos, valores e dados de contato são ilustrativos.</p>
+  <p>Fotos, valores e dados de contato são ilustrativos.</p>
   <p>Barbearia do Sheik · <span id="year">2026</span></p>
 </div></footer>
 
