@@ -2,7 +2,7 @@
 
 Site institucional de página única inspirado no projeto [Barbearia do Jarbas](https://github.com/Nakshimov/barbeariadojarbas), com identidade visual preto + dourado, referências de arabescos e clima de luxo — sem perder o foco em cortes, barba e atendimento de barbearia.
 
-Abra `index.html` no navegador para visualizar. A publicação é feita automaticamente pelo GitHub Pages via `.github/workflows/deploy-pages.yml`.
+Abra `index.html` no navegador para visualizar. A publicação é feita automaticamente pelo GitHub Pages a partir do branch `main`.
 
 **Endereço de publicação:** https://nakshimov.github.io/barbeariadosheik/
 
@@ -21,7 +21,6 @@ Todo o conteúdo abaixo é **ilustrativo** e precisa ser substituído por inform
 
 - `index.html` — página completa (HTML, CSS e JS inline)
 - `sitemap.xml` e `robots.txt` — arquivos de SEO
-- `.github/workflows/deploy-pages.yml` — deploy automático no GitHub Pages
 
 ## Mobile
 
