@@ -1,0 +1,28 @@
+{
+  "name": "Barbearia do Sheik",
+  "short_name": "Sheik",
+  "description": "Cortes precisos, barba esculpida e um ritual de luxo em Unaí",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1e1a14",
+  "theme_color": "#1e1a14",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "categories": ["lifestyle", "beauty"],
+  "shortcuts": [
+    {
+      "name": "Agendar",
+      "short_name": "Agendar",
+      "description": "Agendar um horário na barbearia",
+      "url": "agendamento.html"
+    }
+  ]
+}
